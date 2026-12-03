@@ -1,0 +1,31 @@
+# Fixed-Length Arrays vs Variable-Length Arrays
+
+Arrays are used to store multiple values of the same data type in C. They can be fixed in size or have a size decided during program execution.
+
+| Fixed-Length Array | Variable-Length Array |
+|---|---|
+| Size is fixed during declaration. | Size is decided at runtime. |
+| Cannot change its size after declaration. | Initial size depends on a variable. |
+| Easy to declare and use. | Useful when size is not known beforehand. |
+| Example: `int a[10];` | Example: `int a[n];` |
+
+## Fixed-Length Array Example
+
+```c
+int a[5] = {1, 2, 3, 4, 5};
+```
+
+## Variable-Length Array Example
+
+```c
+int n;
+
+printf("Enter the size: ");
+scanf("%d", &n);
+
+int a[n];
+```
+
+## Conclusion
+
+Fixed-length arrays have a predetermined size, whereas variable-length arrays allow the size to be decided during execution.
