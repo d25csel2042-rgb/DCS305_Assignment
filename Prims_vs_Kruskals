@@ -1,0 +1,16 @@
+# Prim's Algorithm vs Kruskal's Algorithm
+
+Prim's and Kruskal's algorithms are used to find the Minimum Spanning Tree (MST) of a weighted graph.
+
+| Prim's Algorithm | Kruskal's Algorithm |
+|---|---|
+| Starts from a vertex. | Starts by sorting the edges. |
+| Selects the smallest connecting edge. | Selects the smallest available edge. |
+| Builds one connected tree. | Builds separate trees and joins them. |
+| Uses a visited array or priority queue. | Uses Disjoint Set Union. |
+| Suitable for dense graphs. | Suitable for sparse graphs. |
+| Time complexity: O(V²) with a matrix. | Time complexity: O(E log E). |
+
+## Conclusion
+
+Both algorithms are used to find the Minimum Spanning Tree. Prim's algorithm grows the tree from a starting vertex, while Kruskal's algorithm selects edges according to their weights.
